@@ -1,13 +1,23 @@
 <img src="assets/hero.svg" alt="Shivangi Mundra, Senior Android Engineer. A commit graph of the apps and AI builds listed below." width="100%">
 
+<img src="assets/sign-prod.svg" alt="In production: apps at scale" width="100%">
+
+<p align="center">
+<a href="https://www.linkedin.com/in/shivangimundra/"><img src="assets/card-temple.svg" alt="My Temple Connect: donation platform for ISKCON temples, 10,000+ payments a month, 15K+ daily users, 99.8% crash-free" width="410"></a>
+<a href="https://www.linkedin.com/in/shivangimundra/"><img src="assets/card-qtech.svg" alt="Qtech: led Nirvana, a hotel and flight booking app in Compose, and added Stripe, Razorpay and PayU to fintech apps" width="410"></a>
+</p>
+
 <img src="assets/sign-apps.svg" alt="Shipped: Android apps" width="100%">
 
 <p align="center">
 <a href="https://github.com/shiv-eng/vaani"><img src="assets/card-vaani.svg" alt="Vaani: an offline voice recorder that transcribes Hindi and English on the phone. Live on Google Play." width="410"></a>
-<a href="https://docuclean.app"><img src="assets/card-docuclean.svg" alt="DocuClean: a PDF toolkit to remove watermarks, merge, split and compress PDFs" width="410"></a>
+<a href="https://thumbbreak.com"><img src="assets/card-thumbbreak.svg" alt="Thumbbreak: counts Reels and Shorts across apps and locks the feed at your limit" width="410"></a>
 </p>
 <p align="center">
+<a href="https://docuclean.app"><img src="assets/card-docuclean.svg" alt="DocuClean: a PDF SaaS with 1,000+ users in 90+ countries" width="410"></a>
 <a href="https://github.com/shiv-eng/ScreenRecorderApp"><img src="assets/card-recorder.svg" alt="Screen Recorder: an Android screen recorder built with Jetpack Compose and the MediaProjection API" width="410"></a>
+</p>
+<p align="center">
 <a href="https://github.com/shiv-eng/NewsAppMVVMArchitecture"><img src="assets/card-news.svg" alt="News App: offline-first news with Compose, Hilt, Room, Retrofit and WorkManager" width="410"></a>
 </p>
 
@@ -22,6 +32,8 @@
 </p>
 
 <img src="assets/how.svg" alt="How I work, and the tools I use: Kotlin, Jetpack Compose, KMP, Hilt, Room, Retrofit, WorkManager, ML Kit, TensorFlow Lite, whisper.cpp, ONNX, FastAPI, Python, LLM agents and RAG." width="100%">
+
+<img src="assets/certs.svg" alt="Certifications and community: Google Cloud 2026 (Gemini Enterprise), Anthropic 2026 (Claude Code in Action), mentor at Women in AI." width="100%">
 
 <img src="assets/next.svg" alt="Next commit: your team. Open to senior Android engineer roles." width="100%">
 
